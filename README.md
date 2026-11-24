@@ -5,7 +5,7 @@ Module 6.1 Web Development, Grafisch Lyceum Utrecht, 2026–2027.
 
 Bezoekers varen mee met een filmopname uit **1929**, gemaakt vanaf een boot op de Oudegracht van de Gaardbrug tot onder het stadhuis. Naast de film loopt een **interactieve kaart live mee**: je ziet waar de boot is, bij elke brug en werf verschijnt informatie met beelden uit het archief, en met één tik op de kaart **vaar je naar een ander punt** (vooruit of achteruit). Medewerkers beheren alles zelf in een eenvoudig **CMS**.
 
-![Hoofdscherm op het digibord](docs/img/app-hoofdscherm.png)
+![Hoofdscherm op het digibord](docs/img/app-hoofdscherm.jpg)
 
 ## Team
 

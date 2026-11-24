@@ -376,12 +376,12 @@ Gerealiseerd (screenshots in `docs/img/`):
 
 | Intro / wachtscherm | Hoofdscherm |
 |---|---|
-| ![Intro](img/app-intro.png) | ![Hoofdscherm](img/app-hoofdscherm.png) |
+| ![Intro](img/app-intro.jpg) | ![Hoofdscherm](img/app-hoofdscherm.jpg) |
 
 ### CMS
 Paarse kopbalk met logo en menu (Overzicht, Punten & afbeeldingen, Vaarroute, Quiz, Teksten & instellingen, Gebruikers), daaronder een smalle inhoudskolom met kaarten (`card`). Formulieren hebben labels boven de velden, hulpteksten, Nederlands en Engels naast elkaar, een foutoverzicht bovenaan met links naar de velden, en één duidelijke primaire knop.
 
-![CMS – punt bewerken](img/cms-punt-bewerken.png)
+![CMS – punt bewerken](img/cms-punt-bewerken.jpg)
 
 ## 9. Testplan
 
