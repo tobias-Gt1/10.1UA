@@ -1,4 +1,4 @@
-# Logboek – team Grachtgenoten
+# Logboek – team Lucky nr 13
 
 Dit logboek vult de [commitgeschiedenis](https://github.com/tobias-gt1/10.1ua/commits) aan. Elke werkdag: wat is er gedaan, door wie, wat liep er mis en wat is de volgende stap.
 

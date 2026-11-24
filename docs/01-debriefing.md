@@ -8,7 +8,7 @@
 | **Contactpersoon** | Ellen Blom, educator – e.blom@hetutrechtsarchief.nl |
 | **Briefing ontvangen** | 28 oktober 2026 (schriftelijke briefing ‘Ontwikkeling informatieve website waarin video gecombineerd wordt met bronmateriaal uit Het Utrechts Archief’) |
 | **Datum toelichting** | woensdag 11 november 2026, 13:15 (Ellen Blom op school) |
-| **Deelnemers** | Ellen Blom (HUA), Tobias en Valerio (team Grachtgenoten), docenten Web Development |
+| **Deelnemers** | Ellen Blom (HUA), Tobias en Valerio (team Lucky nr 13), docenten Web Development |
 | **Eindpresentatie** | maandag 7 december 2026, 10:00–12:00, auditorium Het Utrechts Archief, voor een jury |
 
 ## 2. Doel van het gesprek

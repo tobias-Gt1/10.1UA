@@ -1,6 +1,6 @@
 # Plan van Aanpak – ‘Ontmoet de Oudegracht’
 
-**Team:** Grachtgenoten (Tobias, Valerio) · **Opdrachtgever:** Het Utrechts Archief, Ellen Blom · **Versie:** 1.1, november 2026
+**Team:** Lucky nr 13 (Tobias, Valerio) · **Opdrachtgever:** Het Utrechts Archief, Ellen Blom · **Versie:** 1.1, november 2026
 
 ## 1. Inleiding
 

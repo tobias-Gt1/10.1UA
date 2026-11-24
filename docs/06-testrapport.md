@@ -1,6 +1,6 @@
 # Testrapport – ‘Ontmoet de Oudegracht’
 
-**Team:** Grachtgenoten · **Versie:** 1.0 · **Testdatum automatische tests:** 24 november 2026
+**Team:** Lucky nr 13 · **Versie:** 1.0 · **Testdatum automatische tests:** 24 november 2026
 
 ## 1. Samenvatting
 

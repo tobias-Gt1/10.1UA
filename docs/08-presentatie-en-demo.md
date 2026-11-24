@@ -28,7 +28,7 @@ Tip: spreek er een eigen uitleg overheen (bijv. met Clipchamp/iMovie) of neem ee
 | 2:20 | Vaarroute, quiz, instellingen | Alles zelf te beheren, zonder technische kennis |
 
 ## Opbouw presentatie (± 10 minuten + vragen)
-1. **Wie zijn wij** – team Grachtgenoten, Tobias en Valerio (30 s)
+1. **Wie zijn wij** – team Lucky nr 13, Tobias en Valerio (30 s)
 2. **De vraag van Het Utrechts Archief** – 900 jaar Oudegracht, film uit 1929, families (1 min)
 3. **Ons idee** – ‘Vaar mee door 1929’: film + meevarende kaart + verhalen per brug (1 min)
 4. **Live demo op het digibord** – volg het draaiboek hierboven, laat een jurylid zelf een punt aantikken (4 min)

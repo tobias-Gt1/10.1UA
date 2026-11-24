@@ -2,13 +2,13 @@
 
 | | |
 |---|---|
-| **Offertenummer** | GG-2026-001 |
+| **Offertenummer** | LN13-2026-001 |
 | **Datum** | 24 november 2026 |
 | **Geldig tot** | 24 december 2026 |
 | **Betreft** | Interactieve webapplicatie en CMS ‘Ontmoet de Oudegracht’ |
 
 **Van**
-Team Grachtgenoten – Tobias en Valerio
+Team Lucky nr 13 – Tobias en Valerio
 Studenten Web Development, Grafisch Lyceum Utrecht
 KvK-nummer: n.v.t. (studentenproject) · btw-nummer: n.v.t. · IBAN: n.v.t.
 
@@ -75,7 +75,7 @@ Gaat u akkoord met deze offerte? Dan ontvangen wij graag een getekend exemplaar 
 Met vriendelijke groet,
 
 Tobias en Valerio
-Team Grachtgenoten
+Team Lucky nr 13
 
 | Voor akkoord – Het Utrechts Archief | |
 |---|---|
@@ -86,4 +86,4 @@ Team Grachtgenoten
 *Bijlage: Algemene Voorwaarden BNO.*
 
 ---
-<small>Offerte GG-2026-001 · Team Grachtgenoten · pagina 1 van 1</small>
+<small>Offerte LN13-2026-001 · Team Lucky nr 13 · pagina 1 van 1</small>

@@ -11,7 +11,7 @@ Bezoekers varen mee met een filmopname uit **1929**, gemaakt vanaf een boot op d
 
 | | |
 |---|---|
-| **Teamnaam** | Grachtgenoten |
+| **Teamnaam** | Lucky nr 13 |
 | **Teamleden** | Tobias, Valerio |
 | **Opdrachtgever** | Het Utrechts Archief – Ellen Blom (educator) |
 | **Eindpresentatie** | maandag 7 december 2026, 10:00–12:00, auditorium Het Utrechts Archief, Hamburgerstraat 28, Utrecht |

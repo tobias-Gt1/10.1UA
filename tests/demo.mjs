@@ -147,7 +147,7 @@ async function caption(page, text, ms = 3500) {
     await page.goto(`${BASE}/admin/users.php`);
     await caption(page, 'Beheerders geven collega’s toegang. Beveiligd met rollen, CSRF-tokens en blokkade na 5 foute pogingen.', 4500);
     await page.goto(`${BASE}/admin/help.php`);
-    await caption(page, 'En er is een handleiding voor medewerkers. – Team Grachtgenoten (Tobias en Valerio)', 4500);
+    await caption(page, 'En er is een handleiding voor medewerkers. – Team Lucky nr 13 (Tobias en Valerio)', 4500);
     await ctx.close();
 }
 

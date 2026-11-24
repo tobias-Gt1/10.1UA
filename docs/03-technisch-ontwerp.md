@@ -1,6 +1,6 @@
 # Technisch Ontwerp – ‘Ontmoet de Oudegracht’
 
-**Team:** Grachtgenoten (Tobias, Valerio) · **Versie:** 1.1, november 2026
+**Team:** Lucky nr 13 (Tobias, Valerio) · **Versie:** 1.1, november 2026
 
 ## 1. Inleiding
 
