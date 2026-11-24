@@ -1,0 +1,12 @@
+{
+  "name": "oudegracht-tests",
+  "private": true,
+  "description": "Automatische tests (alleen voor ontwikkeling; niet nodig op de server)",
+  "type": "module",
+  "scripts": {
+    "test": "node e2e.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.10.2"
+  }
+}
