@@ -1,0 +1,19 @@
+# Configuratie met wachtwoorden – nooit in Git
+src/config/config.php
+
+# Geüploade bestanden van het CMS (de startbeelden in uploads/seed blijven in Git)
+src/public/uploads/images/*
+src/public/uploads/video/*
+!src/public/uploads/images/.gitkeep
+!src/public/uploads/video/.gitkeep
+
+# Tests
+tests/node_modules/
+tests/results/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
