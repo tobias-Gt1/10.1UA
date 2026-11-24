@@ -203,7 +203,7 @@ $v = static fn (string $file): string => $file . '?v=' . filemtime(PUBLIC_ROOT .
         <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
     <div class="zoom-stage" id="zoom-stage" tabindex="0" data-i18n-label="zoomStage">
-        <img id="lightbox-image" alt="" draggable="false">
+        <img id="lightbox-image" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" draggable="false">
     </div>
     <div class="lightbox__bar">
         <div class="lightbox__zoom">
